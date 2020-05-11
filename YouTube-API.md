@@ -11,37 +11,42 @@ by hwa.hyeon@insertcoin.me
 * list
   * by channel ID 
   * by YouTube username 
-  * my channel [로그인 필요]
+  * my channel
 
 **2. ChannelSections**
 : 채널 내 섹션
 * list
   * by channel ID
-  * my channel [로그인 필요]
+  * my channel
 
 **3. CommentThreads**
 : 댓글답글 묶음
 * list
   * by video ID
   * by channel ID
-  * all threads related to channel ID
 
 **4. Comment**
 : 개별 댓글/답글
 * list
   * by ID
   * by parent ID
-* insert
 
 **5. Playlists**
 : 재생목록
 * list
+  * by ID
+  * by channel ID
+  * my playlist
 * insert
+* delete
 
 **6. PlaylistItems**
 : 재생목록 내 아이템
 * list
+  * by ID
+  * my playlist ID
 * insert
+* delete
 
 **7. Search**
 * list
@@ -49,6 +54,10 @@ by hwa.hyeon@insertcoin.me
 **8. Subscriptions**
 : 구독
 * list
+  * by channel ID
+  * by ID
+  * mine
+  * my Subscribers
 
 **9. Videos**
 * list
