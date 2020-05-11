@@ -1,5 +1,5 @@
 [YouTube](YouTube-API)
 
-[Twitch](Twitch-API-정리)
+[Twitch](Twitch-API)
 
 [Vimeo](Vimeo-API)
