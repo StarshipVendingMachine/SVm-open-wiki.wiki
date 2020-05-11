@@ -1,14 +1,11 @@
 ## [api docs](https://developer.vimeo.com/api/reference)
 by bohyun.jo@insertcoin.me
-> 자세한 response 확인은 링크를 걸어두었음
-
+> 자세한 response 확인은 링크를 걸어두었음<br>
 > 주요 기능들 위주로 나열함 
 
 
 ## [가이드라인](https://developer.vimeo.com/guidelines)
 > [rate-limiting 자세히 보기](https://developer.vimeo.com/guidelines/rate-limiting)
-
-
 
 
 ### 비디오 정보
