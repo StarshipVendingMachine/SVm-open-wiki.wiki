@@ -78,7 +78,7 @@ by hwa.hyeon@insertcoin.me
 * control
 
 **2. LiveChatBans**
-: 채팅 차단/해제
+: 채팅에서 특정 사용자 참여금지/해제
 * insert
 * delete
 
