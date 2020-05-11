@@ -1,3 +1,3 @@
 [YouTube](YouTube-API)
 
-[Vimeo](Vimeo-API)
+[Vimeo](Vimeo-API-정리)
