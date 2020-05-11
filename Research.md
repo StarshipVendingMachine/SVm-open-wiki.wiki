@@ -1,1 +1,3 @@
-[YouTube (hwa.hyeon@insertcoin.me)](YouTube-API)
+[YouTube](YouTube-API)
+
+[Vimeo](Vimeo-API)
