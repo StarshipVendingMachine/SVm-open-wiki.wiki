@@ -2,8 +2,6 @@
 by hwa.hyeon@insertcoin.me
 > 유튜브 API는 할당량(Quota)이 있어서 계산하고 써야함
 
-> 유튜브 실시간라이브/시청/채널 에서 할 수 있는 기능은 거의다 가능함
-
 ## Data 
 (https://developers.google.com/youtube/v3/docs)
 
