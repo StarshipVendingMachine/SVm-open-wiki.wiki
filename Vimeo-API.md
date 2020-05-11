@@ -1,6 +1,7 @@
 ## [api docs](https://developer.vimeo.com/api/reference)
 by bohyun.jo@insertcoin.me
 > 자세한 response 확인은 링크를 걸어두었음
+
 > 주요 기능들 위주로 나열함 
 
 
