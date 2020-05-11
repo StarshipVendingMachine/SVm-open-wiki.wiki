@@ -80,6 +80,8 @@ by hwa.hyeon@insertcoin.me
 **2. LiveChatBans**
 : 채팅에서 특정 사용자 참여금지/해제
 * insert
+  * Permanently : 영구정지
+  * Temporarily : 일시정지
 * delete
 
 **3. LiveChatMessages**
