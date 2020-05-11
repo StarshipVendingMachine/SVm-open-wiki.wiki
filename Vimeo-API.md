@@ -80,3 +80,17 @@ GET https://api.vimeo.com/tags/{word}
 * 관련 동영상 정보
 * uri
 * 태그에 연결된 비디오 수 ...
+
+
+---
+### 그룹(비메오 내 커뮤니티)
+```javascript
+GET https://api.vimeo.com/groups/{group_id}
+```
+[그룹 레퍼런스](https://developer.vimeo.com/api/reference/groups#get_group)
+* 그룹설명
+* 그룹 유저정보
+* uri
+* 비디오 수
+* 그룹이미지
+* 그룹소유자
