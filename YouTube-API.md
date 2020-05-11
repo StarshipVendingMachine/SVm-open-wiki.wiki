@@ -60,6 +60,7 @@ by hwa.hyeon@insertcoin.me
   * my Subscribers
 
 **9. Videos**
+: 개별 비디오
 * list
 * rate : 좋아요/싫어요/해제
 * reportAbuse : 신고
@@ -72,8 +73,8 @@ by hwa.hyeon@insertcoin.me
 : 라이브 스트리밍 이벤트
 * list
   * by ID
-  * by broadcast status [로그인 필요]
-  * my broadcasts [로그인 필요]
+  * by broadcast status
+  * my broadcasts
 * control
 
 **2. LiveChatBans**
